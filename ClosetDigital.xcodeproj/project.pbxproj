@@ -1,0 +1,339 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		000000000000000000000001 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SWIFT_VERSION = "6.0";
+				CLANG_ENABLE_MODULES = "YES";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			};
+			name = "Debug";
+		};
+		000000000000000000000002 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SWIFT_VERSION = "6.0";
+				CLANG_ENABLE_MODULES = "YES";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+			};
+			name = "Release";
+		};
+		000000000000000000000003 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = ("000000000000000000000001", "000000000000000000000002");
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000004 = {
+			isa = "PBXGroup";
+			children = ("000000000000000000000007", "000000000000000000000010", "00000000000000000000001B", "000000000000000000000005");
+			sourceTree = "<group>";
+		};
+		000000000000000000000005 = {
+			isa = "PBXGroup";
+			children = ("000000000000000000000008", "000000000000000000000011", "00000000000000000000001C");
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		000000000000000000000006 = {
+			isa = "PBXProject";
+			attributes = {
+				TargetAttributes = {
+					00000000000000000000001A = {
+						TestTargetID = "00000000000000000000000F";
+					};
+					000000000000000000000025 = {
+						TestTargetID = "00000000000000000000000F";
+					};
+				};
+			};
+			buildConfigurationList = "000000000000000000000003";
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = "en";
+			knownRegions = ("en", "Base");
+			mainGroup = "000000000000000000000004";
+			productRefGroup = "000000000000000000000005";
+			projectDirPath = "";
+			projectRoot = "";
+			targets = ("00000000000000000000000F", "00000000000000000000001A", "000000000000000000000025");
+		};
+		000000000000000000000007 = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			path = "ClosetDigital";
+			sourceTree = "<group>";
+		};
+		000000000000000000000008 = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "ClosetDigital.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		000000000000000000000009 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yagomilitao.ClosetDigital";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				INFOPLIST_KEY_CFBundleDisplayName = "Closet Digital";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+				ENABLE_PREVIEWS = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			};
+			name = "Debug";
+		};
+		00000000000000000000000A = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yagomilitao.ClosetDigital";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				INFOPLIST_KEY_CFBundleDisplayName = "Closet Digital";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+				ENABLE_PREVIEWS = "YES";
+			};
+			name = "Release";
+		};
+		00000000000000000000000B = {
+			isa = "XCConfigurationList";
+			buildConfigurations = ("000000000000000000000009", "00000000000000000000000A");
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		00000000000000000000000C = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000000D = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000000E = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000000F = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = "00000000000000000000000B";
+			buildPhases = ("00000000000000000000000C", "00000000000000000000000D", "00000000000000000000000E");
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = ("000000000000000000000007");
+			name = "ClosetDigital";
+			productName = "ClosetDigital";
+			productReference = "000000000000000000000008";
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000010 = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			path = "ClosetTests";
+			sourceTree = "<group>";
+		};
+		000000000000000000000011 = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.cfbundle";
+			includeInIndex = 0;
+			path = "ClosetTests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		000000000000000000000012 = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = "000000000000000000000006";
+			proxyType = 1;
+			remoteGlobalIDString = "00000000000000000000000F";
+			remoteInfo = "ClosetDigital";
+		};
+		000000000000000000000013 = {
+			isa = "PBXTargetDependency";
+			target = "00000000000000000000000F";
+			targetProxy = "000000000000000000000012";
+		};
+		000000000000000000000014 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yagomilitao.ClosetTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClosetDigital.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ClosetDigital";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			};
+			name = "Debug";
+		};
+		000000000000000000000015 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yagomilitao.ClosetTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClosetDigital.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ClosetDigital";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+			name = "Release";
+		};
+		000000000000000000000016 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = ("000000000000000000000014", "000000000000000000000015");
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000017 = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000018 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000019 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001A = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = "000000000000000000000016";
+			buildPhases = ("000000000000000000000017", "000000000000000000000018", "000000000000000000000019");
+			buildRules = ();
+			dependencies = ("000000000000000000000013");
+			fileSystemSynchronizedGroups = ("000000000000000000000010");
+			name = "ClosetTests";
+			productName = "ClosetTests";
+			productReference = "000000000000000000000011";
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		00000000000000000000001B = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			path = "ClosetUITests";
+			sourceTree = "<group>";
+		};
+		00000000000000000000001C = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.cfbundle";
+			includeInIndex = 0;
+			path = "ClosetUITests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		00000000000000000000001D = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = "000000000000000000000006";
+			proxyType = 1;
+			remoteGlobalIDString = "00000000000000000000000F";
+			remoteInfo = "ClosetDigital";
+		};
+		00000000000000000000001E = {
+			isa = "PBXTargetDependency";
+			target = "00000000000000000000000F";
+			targetProxy = "00000000000000000000001D";
+		};
+		00000000000000000000001F = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yagomilitao.ClosetUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				TEST_TARGET_NAME = "ClosetDigital";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			};
+			name = "Debug";
+		};
+		000000000000000000000020 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yagomilitao.ClosetUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				TEST_TARGET_NAME = "ClosetDigital";
+			};
+			name = "Release";
+		};
+		000000000000000000000021 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = ("00000000000000000000001F", "000000000000000000000020");
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000022 = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000023 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000024 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000025 = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = "000000000000000000000021";
+			buildPhases = ("000000000000000000000022", "000000000000000000000023", "000000000000000000000024");
+			buildRules = ();
+			dependencies = ("00000000000000000000001E");
+			fileSystemSynchronizedGroups = ("00000000000000000000001B");
+			name = "ClosetUITests";
+			productName = "ClosetUITests";
+			productReference = "00000000000000000000001C";
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+	};
+	rootObject = "000000000000000000000006";
+}
