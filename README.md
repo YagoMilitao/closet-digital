@@ -26,7 +26,7 @@
 
 Aplicativo pessoal nativo para catalogar roupas, importar fotos e recibos, montar looks, organizar ocasiões e estações, simular peças desejadas e consultar looks no relógio. O primeiro MVP funciona sem internet; não existe backend ou serviço pago previsto.
 
-**Estado atual:** fundação de engenharia e automação. Nenhum app, target ou teste Swift implementado ainda. A primeira tarefa será CD-001, validação do ambiente.
+**Estado atual:** o app iOS tem cinco abas com conteúdo provisório (Closet, Looks, Seasons, Events e More). A persistência local está prevista para o CD-004.
 
 Arquitetura sugerida: SwiftUI → ViewModel → Use Case → Repository Protocol → Adapter (SwiftData / FileManager / Vision). Consulte [arquitetura](docs/architecture.md) e [produto](docs/product.md).
 
@@ -53,7 +53,15 @@ python3 scripts/validate_harness.py
 bash scripts/check-environment.sh
 ```
 
-Não execute comandos Xcode de build/test até criar o projeto na CD-003. Leia [primeira sprint](specs/sprint-01.md).
+O projeto requer iOS 17.0 ou posterior. Ambiente de referência do CD-003: Xcode 27.3 e Swift 6.4.4.
+
+```sh
+open ClosetDigital.xcodeproj
+```
+
+No Xcode, selecione o scheme `ClosetDigital` e um simulador de iPhone disponível. Use **Product → Build** (⌘B), **Run** (⌘R) e **Test** (⌘U). O teste `NavigationUITests.testTabNavigation()` abre o app em Closet, percorre as outras quatro abas e volta à primeira.
+
+Consulte a [primeira sprint](specs/sprint-01.md) e as [evidências do CD-003](docs/evidence/CD-003.md).
 
 ## Uso com IA
 

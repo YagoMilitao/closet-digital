@@ -4,7 +4,7 @@ import SwiftUI
 struct ClosetDigitalApp: App {
     var body: some Scene {
         WindowGroup {
-            EmptyView()
+            RootTabView()
         }
     }
 }
