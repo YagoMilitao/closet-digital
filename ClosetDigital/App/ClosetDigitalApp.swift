@@ -45,7 +45,9 @@ private struct ClosetRoot: View {
         if let repository {
             RootTabView(
                 fetchGarments: FetchGarmentsUseCase(repository: repository),
-                saveGarment: SaveGarmentUseCase(repository: repository)
+                saveGarment: SaveGarmentUseCase(repository: repository),
+                archiveGarment: ArchiveGarmentUseCase(repository: repository),
+                deleteGarment: DeleteGarmentUseCase(repository: repository)
             )
         } else if failed {
             ContentUnavailableView {
@@ -89,4 +91,26 @@ private struct ClosetRoot: View {
 
 #Preview("Large text") {
     ClosetRoot(inMemory: true).dynamicTypeSize(.accessibility5)
+}
+
+#Preview("Closet in dark mode") {
+    let sample = Result {
+        let configuration = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let container = try ModelContainer(for: StoredGarment.self, configurations: configuration)
+        let repository = SwiftDataGarmentRepository(container: container)
+        try repository.save(Garment(name: "Sunglasses", category: .eyewear))
+        try repository.save(Garment(name: "Blue shirt", category: .shirt))
+        return repository
+    }
+    if case .success(let repository) = sample {
+        ClosetView(
+            fetchGarments: FetchGarmentsUseCase(repository: repository),
+            saveGarment: SaveGarmentUseCase(repository: repository),
+            archiveGarment: ArchiveGarmentUseCase(repository: repository),
+            deleteGarment: DeleteGarmentUseCase(repository: repository)
+        )
+        .preferredColorScheme(.dark)
+    } else {
+        Text("Could not open the sample store.")
+    }
 }

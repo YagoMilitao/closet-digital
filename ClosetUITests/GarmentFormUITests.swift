@@ -46,19 +46,31 @@ final class GarmentFormUITests: XCTestCase {
         XCTAssertTrue(card.label.contains("Shirt"))
         let identifier = card.identifier
         card.tap()
+        let edit = app.buttons["garment.detail.edit"]
+        XCTAssertTrue(edit.waitForExistence(timeout: 5))
+        edit.tap()
         XCTAssertTrue(name.waitForExistence(timeout: 5))
         XCTAssertEqual(name.value as? String, "Blue")
         chooseCategory("Pants", in: app)
         app.buttons["garment.save"].tap()
 
+        let details = app.navigationBars["Garment Details"]
+        XCTAssertTrue(details.waitForExistence(timeout: 5))
+        let category = app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'Pants'")).firstMatch
+        XCTAssertTrue(category.waitForExistence(timeout: 5))
+        details.buttons.element(boundBy: 0).tap()
         let updated = app.buttons[identifier]
         XCTAssertTrue(updated.waitForExistence(timeout: 5))
         XCTAssertTrue(updated.label.contains("Pants"))
         XCTAssertEqual(cards(in: app).count, 1)
         updated.tap()
+        XCTAssertTrue(edit.waitForExistence(timeout: 5))
+        edit.tap()
         XCTAssertTrue(name.waitForExistence(timeout: 5))
         chooseCategory("Shirt", in: app)
         app.buttons["garment.cancel"].tap()
+        XCTAssertTrue(details.waitForExistence(timeout: 5))
+        details.buttons.element(boundBy: 0).tap()
         XCTAssertTrue(updated.waitForExistence(timeout: 5))
         XCTAssertTrue(updated.label.contains("Pants"))
 

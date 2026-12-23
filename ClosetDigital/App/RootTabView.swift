@@ -3,10 +3,17 @@ import SwiftUI
 struct RootTabView: View {
     let fetchGarments: FetchGarmentsUseCase
     let saveGarment: SaveGarmentUseCase
+    let archiveGarment: ArchiveGarmentUseCase
+    let deleteGarment: DeleteGarmentUseCase
 
     var body: some View {
         TabView {
-            ClosetView(fetchGarments: fetchGarments, saveGarment: saveGarment)
+            ClosetView(
+                fetchGarments: fetchGarments,
+                saveGarment: saveGarment,
+                archiveGarment: archiveGarment,
+                deleteGarment: deleteGarment
+            )
                 .tabItem { Label("Closet", systemImage: "tshirt") }
             PlaceholderTab(title: "Looks", systemImage: "person.crop.rectangle", message: "No looks yet")
             PlaceholderTab(title: "Seasons", systemImage: "leaf", message: "No seasons yet")
