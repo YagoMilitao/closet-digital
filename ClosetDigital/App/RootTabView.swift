@@ -1,9 +1,13 @@
 import SwiftUI
 
 struct RootTabView: View {
+    let fetchGarments: FetchGarmentsUseCase
+    let saveGarment: SaveGarmentUseCase
+
     var body: some View {
         TabView {
-            PlaceholderTab(title: "Closet", systemImage: "tshirt", message: "No garments yet")
+            ClosetView(fetchGarments: fetchGarments, saveGarment: saveGarment)
+                .tabItem { Label("Closet", systemImage: "tshirt") }
             PlaceholderTab(title: "Looks", systemImage: "person.crop.rectangle", message: "No looks yet")
             PlaceholderTab(title: "Seasons", systemImage: "leaf", message: "No seasons yet")
             PlaceholderTab(title: "Events", systemImage: "calendar", message: "No events yet")
@@ -26,13 +30,4 @@ private struct PlaceholderTab: View {
             Label(title, systemImage: systemImage)
         }
     }
-}
-
-#Preview {
-    RootTabView()
-}
-
-#Preview("Large text") {
-    RootTabView()
-        .dynamicTypeSize(.accessibility5)
 }

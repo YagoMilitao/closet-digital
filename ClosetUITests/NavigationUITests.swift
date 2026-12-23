@@ -4,6 +4,7 @@ final class NavigationUITests: XCTestCase {
     @MainActor
     func testTabNavigation() {
         let app = XCUIApplication()
+        app.launchArguments = ["-garmentTestStore", UUID().uuidString]
         app.launch()
         XCTAssertTrue(app.navigationBars["Closet"].waitForExistence(timeout: 5))
 
