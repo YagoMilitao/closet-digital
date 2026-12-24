@@ -5,6 +5,7 @@ struct GarmentDetailView: View {
     @State private var confirmingArchive = false
     @State private var confirmingDelete = false
     @State private var actionFailed = false
+    @State private var photoModel = GarmentPhotoViewModel()
 
     let id: UUID
     let model: ClosetViewModel
@@ -14,6 +15,7 @@ struct GarmentDetailView: View {
         Group {
             if let garment = model.garment(id: id) {
                 List {
+                    GarmentPhotoSection(model: photoModel)
                     GarmentInformation(garment: garment)
                     Section {
                         if actionFailed {
@@ -58,6 +60,7 @@ struct GarmentDetailView: View {
                 ContentUnavailableView("Garment unavailable", systemImage: "tshirt")
             }
         }
+        .onDisappear { photoModel.cancel() }
         .navigationTitle("Garment Details")
         .navigationBarTitleDisplayMode(.inline)
     }
